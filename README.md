@@ -2,6 +2,12 @@
 
 A lightweight Preact + TypeScript web app that guides a user through an 8-step interview, estimates the financial cost of staying with the status quo, and generates executive-ready outputs.
 
+Repository:
+[https://github.com/Mustoline/Cost-of-inaction-calculator](https://github.com/Mustoline/Cost-of-inaction-calculator)
+
+Live site:
+[https://mustoline.github.io/Cost-of-inaction-calculator/](https://mustoline.github.io/Cost-of-inaction-calculator/)
+
 ## What This Project Does
 
 - Runs an 8-question calculator flow
@@ -146,6 +152,26 @@ Then open:
 
 [http://127.0.0.1:4173](http://127.0.0.1:4173)
 
+## Deployment
+
+This project is set up to publish to GitHub Pages from the `gh-pages` branch.
+
+To build and publish the live site, run:
+
+```bash
+npm run deploy:pages
+```
+
+That command:
+
+- builds the app with the correct GitHub Pages base path
+- copies the production files into the `gh-pages` branch
+- pushes the updated branch to GitHub
+
+The expected production URL is:
+
+[https://mustoline.github.io/Cost-of-inaction-calculator/](https://mustoline.github.io/Cost-of-inaction-calculator/)
+
 ## Available Scripts
 
 - `npm run dev`
@@ -154,6 +180,8 @@ Then open:
   Runs TypeScript compilation and creates a production build.
 - `npm run preview`
   Serves the production build locally.
+- `npm run deploy:pages`
+  Builds and publishes the site to the `gh-pages` branch for GitHub Pages.
 
 ## Export Outputs
 

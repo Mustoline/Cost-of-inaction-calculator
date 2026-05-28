@@ -2,12 +2,22 @@
   "name": "cost-of-inaction-calculator",
   "private": true,
   "version": "0.1.0",
+  "description": "Boardroom-ready calculator that turns UX and CRO friction into cost-of-inaction estimates with Markdown, PDF, and PowerPoint exports.",
   "type": "module",
+  "homepage": "https://mustoline.github.io/Cost-of-inaction-calculator/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mustoline/Cost-of-inaction-calculator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mustoline/Cost-of-inaction-calculator/issues"
+  },
   "packageManager": "npm@11.12.1",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "preview": "vite preview --host 127.0.0.1 --port 4173"
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "deploy:pages": "node ./scripts/deploy-pages.mjs"
   },
   "dependencies": {
     "jspdf": "^4.2.1",
