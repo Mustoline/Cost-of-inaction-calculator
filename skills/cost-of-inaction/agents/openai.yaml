@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cost Of Inaction"
+  short_description: "Quantify UX friction in business terms"
+  default_prompt: "Use $cost-of-inaction to turn this UX finding into a quantified, decision-maker-ready cost-of-inaction case."
+
+policy:
+  allow_implicit_invocation: true
